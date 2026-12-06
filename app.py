@@ -3,7 +3,6 @@ import pandas as pd
 
 st.set_page_config(page_title="Sahulat Dashboard")
 
-st.title("🚀 Sahulat - Dashboard")
 st.write("Data Cleaning Project")
 
 # Data Load Karna
