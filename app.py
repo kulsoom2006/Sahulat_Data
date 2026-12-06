@@ -4,7 +4,6 @@ import pandas as pd
 st.set_page_config(page_title="Sahulat Dashboard")
 
 st.write("Data Cleaning Project")
-
 # Data Load Karna
 customers = pd.read_csv("customers_clean.csv")
 bookings = pd.read_csv("bookings_clean.csv")
